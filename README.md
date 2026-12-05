@@ -10,16 +10,16 @@
 
 ## التحميل
 
-من صفحة [الإصدارات](../../releases/latest) حمّل ملف `AceCombat8-Arabic-v1.0.0.exe`.
+من صفحة [الإصدارات](../../releases/latest) حمّل ملف `AceCombat8-Arabic-v1.0.1.exe`.
 
 ## التثبيت
 
 1. أغلق اللعبة.
 2. شغّل المثبّت واضغط «تثبيت اللغة العربية». يجد المثبّت اللعبة تلقائيًا من مكتبة Steam، ويمكنك اختيار مجلدها يدويًا.
-3. يضيف المثبّت كل ما يلزم: التعريب، ومحمّل المودات، واختصارًا على سطح المكتب باسم «ACE COMBAT 8 - عربي».
-4. **شغّل اللعبة دائمًا من اختصار سطح المكتب** وستبدأ بالعربية.
+3. يضيف المثبّت كل ما يلزم: التعريب ومحمّل المودات.
+4. **شغّل اللعبة من زر Play في Steam كالمعتاد** وستبدأ بالعربية.
 
-> زر Play في Steam يشغّل اللعبة الأصلية بالإنجليزية مع نظام مكافحة الغش، للعب عبر الإنترنت. للعربية استخدم اختصار سطح المكتب.
+> إن عادت اللعبة بالإنجليزية بعد تحديث لها أو بعد «التحقق من سلامة ملفات اللعبة» في Steam، شغّل المثبّت مرة أخرى.
 
 إن ظهرت رسالة "Windows protected your PC" اضغط More info ثم Run anyway.
 
@@ -35,8 +35,8 @@
 
 ## تنبيه
 
-- للعب الفردي دون اتصال فقط: يشغّل الاختصار اللعبة دون نظام مكافحة الغش. لا تحاول اللعب عبر الإنترنت من الاختصار.
-- صُمّم لإصدار Steam، رقم البناء 26002268. بعد أي تحديث للعبة انتظر نسخة جديدة من التعريب.
+- للعب الفردي دون اتصال فقط: مع التعريب يشغّل زر Play في Steam اللعبة دون نظام مكافحة الغش، فاللعب عبر الإنترنت غير متاح حتى تُزيل التعريب.
+- صُمّم لإصدار Steam، رقم البناء 26581806. بعد أي تحديث للعبة انتظر نسخة جديدة من التعريب.
 - يضيف المثبّت أداة UE4SS ومحمّل المودات War's Mod Loader بإذن صاحبه، ويُحذفان عند الإزالة إن لم تكن هناك مودات أخرى تستخدمهما. إن كان المحمّل مثبّتًا عندك، يستخدمه المثبّت كما هو.
 - أخبرنا بأي نص غير مترجم أو خارج مكانه مع صورة في [Issues](../../issues).
 
@@ -53,6 +53,6 @@
 
 ---
 
-Full Arabic localization of ACE COMBAT 8: Wings of Theve (Steam, build 26002268): 51,256 lines translated from the Japanese script into Modern Standard Arabic with a military tone, covering in-flight radio chatter, menus and the HUD, cutscenes and mission briefings, in the Alyamama font. Aviation terms are the ones Arab air forces use. The one-click installer adds the translation, UE4SS and the mod loader (bundled with the author's permission) and a desktop shortcut. **Always start the game from the «ACE COMBAT 8 - عربي» desktop shortcut**; Steam's own Play button starts the original game with anti-cheat for online play. Offline single player only. Download the installer from [Releases](../../releases/latest).
+Full Arabic localization of ACE COMBAT 8: Wings of Theve (Steam, build 26581806): 51,256 lines translated from the Japanese script into Modern Standard Arabic with a military tone, covering in-flight radio chatter, menus and the HUD, cutscenes and mission briefings, in the Alyamama font. Aviation terms are the ones Arab air forces use. The one-click installer adds the translation, UE4SS and the mod loader (bundled with the author's permission), and Steam's Play button then starts the game in Arabic (anti-cheat off, so offline single player only until the mod is uninstalled; uninstall puts Steam's original launcher back). Download the installer from [Releases](../../releases/latest).
 
 This is a fan project, not affiliated with or endorsed by Bandai Namco. ACE COMBAT is a trademark of Bandai Namco Entertainment Inc.
